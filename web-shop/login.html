@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | FRITZ SPORT</title>
+    <link rel="stylesheet" href="css/login.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="login-box">
+        <h2>FRITZ SPORT</h2>
+        <p>Iniciar Sesión</p>
+
+        <form id="loginForm">
+          <div class="input-group">
+            <label>Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Ingresa tu correo"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label>Contraseña</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="password"
+                placeholder="Ingresa tu contraseña"
+                required
+              />
+              <span id="togglePassword">👁</span>
+            </div>
+          </div>
+
+          <button type="submit" class="login-btn">Iniciar Sesión</button>
+        </form>
+
+        <div class="extra-links">
+          <a href="registro.html">¿No tienes cuenta? Registrarse</a>
+          <a href="index.html">← Volver al inicio</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/login.js"></script>
+  </body>
+</html>

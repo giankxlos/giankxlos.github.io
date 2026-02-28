@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pagos - E-Commerce</title>
+    <link rel="stylesheet" href="css/pago.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo" onclick="window.location.href = 'index.html'">
+          <span class="logo-icon">🛍️</span>
+          <span class="logo-text">E-Commerce</span>
+        </div>
+        <button
+          class="btn-back"
+          onclick="window.location.href = 'carrito.html'"
+        >
+          ← Atrás
+        </button>
+        <div></div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+      <div class="payment-content">
+        <!-- Resumen -->
+        <div class="order-summary">
+          <h2>Resumen de Orden</h2>
+          <div id="orderItems"></div>
+          <div class="summary-total">
+            <span>Total a Pagar:</span>
+            <span id="totalAmount">$0.00</span>
+          </div>
+        </div>
+
+        <!-- Métodos de Pago -->
+        <div class="payment-section">
+          <h2>Método de Pago</h2>
+
+          <!-- Tarjeta de Crédito -->
+          <div class="payment-method">
+            <input type="radio" id="card" name="payment" value="card" checked />
+            <label for="card" class="method-label">
+              <span class="method-icon">💳</span>
+              <div class="method-info">
+                <h3>Tarjeta de Crédito/Débito</h3>
+                <p>Visa, Mastercard, American Express</p>
+              </div>
+            </label>
+            <div class="method-content card-content">
+              <div class="form-group">
+                <label>Número de Tarjeta</label>
+                <input
+                  type="text"
+                  id="cardNumber"
+                  placeholder="4111 1111 1111 1111"
+                  maxlength="19"
+                />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Vencimiento</label>
+                  <input
+                    type="text"
+                    id="cardExpiry"
+                    placeholder="MM/YY"
+                    maxlength="5"
+                  />
+                </div>
+                <div class="form-group">
+                  <label>CVV</label>
+                  <input
+                    type="text"
+                    id="cardCVV"
+                    placeholder="123"
+                    maxlength="4"
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Nombre en la Tarjeta</label>
+                <input type="text" id="cardName" placeholder="Tu Nombre" />
+              </div>
+            </div>
+          </div>
+
+          <!-- PayPal -->
+          <div class="payment-method">
+            <input type="radio" id="paypal" name="payment" value="paypal" />
+            <label for="paypal" class="method-label">
+              <span class="method-icon">🅿️</span>
+              <div class="method-info">
+                <h3>PayPal</h3>
+                <p>Paga de forma segura con tu cuenta PayPal</p>
+              </div>
+            </label>
+            <div class="method-content paypal-content" style="display: none">
+              <p>Serás redirigido a PayPal para completar el pago.</p>
+              <button type="button" class="btn-paypal">Pagar con PayPal</button>
+            </div>
+          </div>
+
+          <!-- Transferencia Bancaria -->
+          <div class="payment-method">
+            <input type="radio" id="transfer" name="payment" value="transfer" />
+            <label for="transfer" class="method-label">
+              <span class="method-icon">🏦</span>
+              <div class="method-info">
+                <h3>Transferencia Bancaria</h3>
+                <p>Transfiere dinero directamente a nuestra cuenta</p>
+              </div>
+            </label>
+            <div class="method-content transfer-content" style="display: none">
+              <div class="bank-info">
+                <p><strong>Banco:</strong> Banco Ejemplo</p>
+                <p><strong>Cuenta:</strong> 1234567890</p>
+                <p><strong>SWIFT:</strong> EJEMPLOXX</p>
+                <p><strong>Concepto:</strong> Tu número de orden</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Efectivo Contra Entrega -->
+          <div class="payment-method">
+            <input type="radio" id="cash" name="payment" value="cash" />
+            <label for="cash" class="method-label">
+              <span class="method-icon">💵</span>
+              <div class="method-info">
+                <h3>Efectivo Contra Entrega</h3>
+                <p>Paga cuando recibas tu pedido</p>
+              </div>
+            </label>
+          </div>
+
+          <!-- Criptomonedas -->
+          <div class="payment-method">
+            <input type="radio" id="crypto" name="payment" value="crypto" />
+            <label for="crypto" class="method-label">
+              <span class="method-icon">₿</span>
+              <div class="method-info">
+                <h3>Criptomonedas</h3>
+                <p>Bitcoin, Ethereum y otras</p>
+              </div>
+            </label>
+            <div class="method-content crypto-content" style="display: none">
+              <p>Recibirás una direción de billetera para completar el pago.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Riesgo y Seguridad -->
+        <div class="security-section">
+          <div class="security-badge">
+            <span class="badge-icon">🔒</span>
+            <div>
+              <strong>Pago 100% Seguro</strong>
+              <p>Todos los pagos se procesan con encriptación SSL</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Botones de Acción -->
+        <div class="action-buttons">
+          <button
+            class="btn-cancel"
+            onclick="window.location.href = 'carrito.html'"
+          >
+            Cancelar
+          </button>
+          <button class="btn-pay" id="payButton">Procesar Pago</button>
+        </div>
+
+        <!-- Términos -->
+        <label class="terms">
+          <input type="checkbox" id="termsAcept" required />
+          <span
+            >He leído y acepto los <a href="#">términos y condiciones</a> y la
+            <a href="#">política de privacidad</a></span
+          >
+        </label>
+      </div>
+    </div>
+
+    <!-- WhatsApp Bot -->
+    <div class="whatsapp-bot">
+      <button
+        class="whatsapp-button"
+        id="whatsappBtn"
+        title="Chat con nosotros"
+      >
+        💬
+      </button>
+      <div class="whatsapp-popup" id="whatsappPopup" style="display: none">
+        <div class="popup-header">
+          <h3>¡Hola! 👋</h3>
+          <button class="close-popup" onclick="closeWhatsApp()">✕</button>
+        </div>
+        <div class="popup-body">
+          <p>¿Necesitas ayuda? Contáctanos por WhatsApp</p>
+          <div class="quick-messages">
+            <button
+              onclick="enviarWhatsApp('Hola, tengo una duda sobre mi orden')"
+            >
+              Sobre mi orden
+            </button>
+            <button onclick="enviarWhatsApp('¿Cuál es el tiempo de envío?')">
+              Tiempo de envío
+            </button>
+            <button onclick="enviarWhatsApp('Tengo un problema con mi compra')">
+              Reportar problema
+            </button>
+          </div>
+          <input
+            type="text"
+            id="customMessage"
+            class="custom-message"
+            placeholder="Tu mensaje..."
+          />
+          <button class="btn-send-whatsapp" onclick="enviarWhatsAppCustom()">
+            Enviar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+      <div class="modal-content">
+        <div class="success-icon">✓</div>
+        <h2>¡Pago Aprobado!</h2>
+        <p id="successMessage"></p>
+        <p>
+          Tu orden ha sido registrada y pronto recibirás un mensaje en WhatsApp.
+        </p>
+        <button class="btn-modal" onclick="irAlInicio()">
+          Volver al Inicio
+        </button>
+      </div>
+    </div>
+
+    <!-- Error Modal -->
+    <div id="errorModal" class="modal">
+      <div class="modal-content error">
+        <div class="error-icon">✕</div>
+        <h2>Error en el Pago</h2>
+        <p id="errorMessage"></p>
+        <button class="btn-modal" onclick="cerrarError()">
+          Intentar de Nuevo
+        </button>
+      </div>
+    </div>
+
+    <script src="js/pago.js"></script>
+  </body>
+</html>

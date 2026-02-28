@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FRITZ SPORT</title>
+    <link rel="stylesheet" href="css/index.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- LOGO -->
+    <nav class="navbar">
+      <div class="logo">FRITZ SPORT</div>
+
+      <div class="nav-links">
+        <a href="#">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#video">Video</a>
+        <a href="#mapa">Ubicación</a>
+      </div>
+
+      <div class="nav-buttons">
+        <button onclick="location.href = 'login.html'">Iniciar Sesión</button>
+        <button onclick="location.href = 'registro.html'">Registrarse</button>
+        <button onclick="location.href = 'carrito.html'">🛒</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>FRITZ SPORT</h1>
+        <p>PARA HACER VENTAS HAY QUE HACER BUENAS COMPRAS.</p>
+        <button onclick="document.getElementById('productos').scrollIntoView()">
+          Ver Productos
+        </button>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="products" id="productos">
+      <h2>Nuestros Productos</h2>
+
+      <div class="products-grid">
+        <!-- PRODUCTO  (18 productos) -->
+
+        <!-- 1 -->
+        <div class="product-card">
+          <img src="ropa1.jpg" />
+          <div class="product-info">
+            <h3>Chaqueta Urban Black</h3>
+            <p>S/ 120</p>
+            <button onclick="addToCart('Chaqueta Urban Black', 120)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="product-card">
+          <img src="ropa2.jpg" />
+          <div class="product-info">
+            <h3>Zapatillas Runner Pro</h3>
+            <p>S/ 180</p>
+            <button onclick="addToCart('Zapatillas Runner Pro', 180)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="product-card">
+          <img src="ropa3.jpg" />
+          <div class="product-info">
+            <h3>Polo Sport White</h3>
+            <p>S/ 65</p>
+            <button onclick="addToCart('Polo Sport White', 65)">Agregar</button>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="product-card">
+          <img src="ropa4.jpg" />
+          <div class="product-info">
+            <h3>Buzo Elite Black</h3>
+            <p>S/ 150</p>
+            <button onclick="addToCart('Buzo Elite Black', 150)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="product-card">
+          <img src="ropa5.jpg" />
+          <div class="product-info">
+            <h3>Short Training Pro</h3>
+            <p>S/ 70</p>
+            <button onclick="addToCart('Short Training Pro', 70)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="product-card">
+          <img src="ropa6.jpg" />
+          <div class="product-info">
+            <h3>Gorra Street Black</h3>
+            <p>S/ 45</p>
+            <button onclick="addToCart('Gorra Street Black', 45)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="product-card">
+          <img src="ropa7.jpg" />
+          <div class="product-info">
+            <h3>Mochila Urban Fit</h3>
+            <p>S/ 130</p>
+            <button onclick="addToCart('Mochila Urban Fit', 130)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="product-card">
+          <img src="ropa8.jpg" />
+          <div class="product-info">
+            <h3>Medias Performance</h3>
+            <p>S/ 25</p>
+            <button onclick="addToCart('Medias Performance', 25)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="product-card">
+          <img src="ropa1.jpg" />
+          <div class="product-info">
+            <h3>Zapatillas Street Max</h3>
+            <p>S/ 210</p>
+            <button onclick="addToCart('Zapatillas Street Max', 210)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="product-card">
+          <img src="ropa2.jpg" />
+          <div class="product-info">
+            <h3>Polo Minimal Black</h3>
+            <p>S/ 75</p>
+            <button onclick="addToCart('Polo Minimal Black', 75)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 11 -->
+        <div class="product-card">
+          <img src="ropa3.jpg" />
+          <div class="product-info">
+            <h3>Chaqueta Wind Runner</h3>
+            <p>S/ 170</p>
+            <button onclick="addToCart('Chaqueta Wind Runner', 170)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 12 -->
+        <div class="product-card">
+          <img src="ropa4.jpg" />
+          <div class="product-info">
+            <h3>Buzo Classic White</h3>
+            <p>S/ 140</p>
+            <button onclick="addToCart('Buzo Classic White', 140)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 13 -->
+        <div class="product-card">
+          <img src="ropa5.jpg" />
+          <div class="product-info">
+            <h3>Short Active Dry</h3>
+            <p>S/ 85</p>
+            <button onclick="addToCart('Short Active Dry', 85)">Agregar</button>
+          </div>
+        </div>
+
+        <!-- 14 -->
+        <div class="product-card">
+          <img src="ropa6.jpg" />
+          <div class="product-info">
+            <h3>Gorra Sport White</h3>
+            <p>S/ 50</p>
+            <button onclick="addToCart('Gorra Sport White', 50)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 15 -->
+        <div class="product-card">
+          <img src="ropa7.jpg" />
+          <div class="product-info">
+            <h3>Bolso Gym Pro</h3>
+            <p>S/ 160</p>
+            <button onclick="addToCart('Bolso Gym Pro', 160)">Agregar</button>
+          </div>
+        </div>
+
+        <!-- 16 -->
+        <div class="product-card">
+          <img src="ropa1.jpg" />
+          <div class="product-info">
+            <h3>Zapatillas Elite Run</h3>
+            <p>S/ 230</p>
+            <button onclick="addToCart('Zapatillas Elite Run', 230)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 17 -->
+        <div class="product-card">
+          <img src="ropa2.jpg" />
+          <div class="product-info">
+            <h3>Polera Street Fit</h3>
+            <p>S/ 135</p>
+            <button onclick="addToCart('Polera Street Fit', 135)">
+              Agregar
+            </button>
+          </div>
+        </div>
+
+        <!-- 18 -->
+        <div class="product-card">
+          <img src="ropa4.jpg" />
+          <div class="product-info">
+            <h3>Muñequeras Pro Pack</h3>
+            <p>S/ 35</p>
+            <button onclick="addToCart('Muñequeras Pro Pack', 35)">
+              Agregar
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="video-section" id="video">
+      <h2>Conoce FRITZ SPORT</h2>
+      <iframe
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+        allowfullscreen
+      ></iframe>
+    </section>
+
+    <!-- MAPA -->
+    <section class="map-section" id="mapa">
+      <h2>Visítanos</h2>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18..."
+        allowfullscreen
+      ></iframe>
+    </section>
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/51994926546" class="whatsapp-btn" target="_blank"
+      >💬</a
+    >
+
+    <!-- FOOTER -->
+    <footer>
+      <h3>FRITZ SPORT</h3>
+      <p>Tienda deportiva premium en Perú.</p>
+      <p>📍 Huánuco - Perú</p>
+      <p>📞 +51 994 926 546</p>
+    </footer>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>

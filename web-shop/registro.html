@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro | FRITZ SPORT</title>
+    <link rel="stylesheet" href="css/registro.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="register-container">
+      <div class="register-box">
+        <h2>FRITZ SPORT</h2>
+        <p>Crear Cuenta</p>
+
+        <form id="registerForm">
+          <div class="input-group">
+            <label>Nombre Completo</label>
+            <input
+              type="text"
+              id="nombre"
+              placeholder="Ingresa tu nombre"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label>Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Ingresa tu correo"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label>Contraseña</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="password"
+                placeholder="Crea una contraseña"
+                required
+              />
+              <span id="togglePassword">👁</span>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label>Confirmar Contraseña</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirma tu contraseña"
+                required
+              />
+              <span id="toggleConfirmPassword">👁</span>
+            </div>
+          </div>
+
+          <button type="submit" class="register-btn">Registrarse</button>
+        </form>
+
+        <div class="extra-links">
+          <a href="login.html">¿Ya tienes cuenta? Iniciar Sesión</a>
+          <a href="index.html">← Volver al inicio</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/registro.js"></script>
+  </body>
+</html>
